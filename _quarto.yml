@@ -1,0 +1,32 @@
+project:
+  type: website
+
+website:
+  title: "fip606"
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - href: Aula1.qmd
+        text: Aula 1
+      - href: Aula2.qmd
+        text: Aula 2
+      - href: Aula3.qmd
+        text: Aula 3
+      - href: Aula4.qmd
+        text: Aula 4
+      - href: Aula5.qmd
+        text: Aula 5
+
+      
+
+format:
+  html:
+    theme:
+      - cosmo
+      - brand
+    css: styles.css
+    toc: true
+
+editor: visual
+
